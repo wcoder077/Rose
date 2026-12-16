@@ -8,7 +8,7 @@ An animated 3D rose that grows and blooms in the browser, made with plain HTML, 
 
 ## The idea
 
-A small greeting page: the visitor presses a button and a rose grows on the screen. I made it to practise CSS 3D transforms and animation without any library.
+A small greeting page: the visitor presses a button and a rose grows on the screen. All the 3D and animation is plain CSS and JavaScript, without any library.
 
 ## Features
 
@@ -53,7 +53,7 @@ script.js     Creates petals and controls the order of the animation
 
 ## Status and roadmap
 
-Finished as a small practice project.
+The animation is complete from start to end.
 
 Ideas for later:
 
